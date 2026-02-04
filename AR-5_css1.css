@@ -1,0 +1,62 @@
+/* CSS Examples Stylesheet */
+
+/* Body background color */
+body {
+    background-color: lightblue;
+}
+
+/* Top header alignment */
+h1 {
+    text-align: center;
+}
+
+/* Second paragraph styling - with border, padding, margin, and line-height */
+#paragraph2 {
+    width: 500px;
+    border: 3px solid green;
+    padding: 15px;
+    margin-left: 20px;
+    line-height: 1.5;
+    background-color: white;
+}
+
+/* Fourth and fifth paragraphs - dark blue boxes with white text */
+.blue {
+    background-color: darkblue;
+    color: white;
+    padding: 10px;
+}
+
+/* Links default color */
+a {
+    color: blue;
+}
+
+/* W3schools link - different color */
+a[href="http://www.w3schools.com"] {
+    color: red;
+}
+
+/* Ordered list - two digit numbering */
+ol {
+    list-style-type: decimal-leading-zero;
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+}
+
+/* Table header background */
+th {
+    background-color: lightgray;
+    border: 1px solid black;
+    padding: 8px;
+}
+
+/* Table cells background and border */
+td {
+    background-color: white;
+    border: 1px solid black;
+    padding: 8px;
+}
